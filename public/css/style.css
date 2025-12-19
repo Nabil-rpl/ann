@@ -1,0 +1,22 @@
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.text-maroon {
+    color: #800000;
+}
+
+h1 {
+    font: optional;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px;
+    text-align: center;
+}
